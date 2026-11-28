@@ -1,0 +1,5 @@
+# Files Git should never upload for reactAI
+node_modules/
+.env
+server/uploads/
+dist/
